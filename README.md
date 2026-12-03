@@ -22,7 +22,7 @@ Ao alterar style.css ou app.js, aumente o `?v=` no index.html para quebrar o cac
 ## Antes dos anúncios
 - Confira no checkout o preço de R$ 29,90 e o produto correto.
 - Confirme na Kiwify que a garantia está em 7 dias e que Pix e cartão estão ativos (a LP promete os dois).
-- Troque `og:image` por um endereço absoluto (ex.: https://SEU-USUARIO.github.io/REPO/images/og.jpg) para a prévia aparecer no WhatsApp.
+- Página publicada: https://erickgit1.github.io/Jogos-de-misterio/ (se mudar de domínio, atualize `og:url` e `og:image`).
 - Se quiser tráfego orgânico do Google, remova a meta tag `robots noindex,nofollow`.
 - Faça uma compra de teste para verificar aprovação, e-mail e acesso aos arquivos.
 O preço futuro da LP não altera automaticamente a oferta na Kiwify.
