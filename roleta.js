@@ -36,7 +36,7 @@ function revelar(celebrar) {
     }
   }
 }
-combo.href = checkoutDoisCasos;
+combo.href = checkoutDoisCasos + location.search; // repassa UTMs do anúncio
 document.querySelectorAll('[data-checkout="kiwify"]').forEach(link => {
   link.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;

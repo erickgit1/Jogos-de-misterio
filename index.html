@@ -1,253 +1,466 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1" name="viewport" />
-    <meta content="noindex,nofollow" name="robots" />
-    <title>Silêncio na Estação | Arquivo de Casos</title>
-    <meta content="Uma noite. Quatro suspeitos. Um jogo original de investigação em PDF." name="description" />
-    <link href="style.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#10231d" />
+    <title>Silêncio na Estação · Jogo de investigação para imprimir e jogar em casa</title>
+    <meta name="description"
+        content="Um jogo de investigação em PDF para imprimir e resolver em casa. Uma noite, quatro suspeitos, 18 evidências. Para jogar a dois, com amigos ou sozinho. De R$ 59,90 por R$ 29,90." />
+
+    <!-- Pré-visualização ao compartilhar (WhatsApp, Instagram, Facebook) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Silêncio na Estação · Jogo de investigação em PDF" />
+    <meta property="og:description"
+        content="Imprima o dossiê, cruze as provas e descubra quem mentiu. Para 1 a 4 jogadores." />
+    <meta property="og:image" content="images/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="preload" as="image" href="images/capa.png" />
+    <link href="style.css?v=3" rel="stylesheet" />
+    <link href="roleta.css?v=3" rel="stylesheet" />
     <link href="favicon.svg" rel="icon" />
-    <link rel="stylesheet" href="roleta.css">
 </head>
 
 <body>
-    <div aria-label="Oferta" class="offer-clock" role="region"><span><span class="bar-reference">De: <s>R$
-                    59,90</s></span> <strong>Por R$ 29,90</strong></span><a data-checkout="kiwify"
-            href="https://pay.kiwify.com.br/8L6KHYg">Comprar Agora! ↗</a></div>
-    <header><a class="brand" href="#inicio"><svg aria-hidden="true" viewbox="0 0 36 36">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+    <div class="announce" role="region" aria-label="Oferta">
+        <span class="dot" aria-hidden="true"></span>
+        <span>Preço de lançamento: <s>R$ 59,90</s> <strong>R$ 29,90</strong></span>
+        <span class="announce-sep" aria-hidden="true">·</span>
+        <span class="announce-extra">Acesso imediato por e-mail</span>
+    </div>
+
+    <header class="site-header">
+        <a class="brand" href="#inicio" aria-label="Arquivo de Casos, voltar ao início">
+            <svg aria-hidden="true" viewBox="0 0 36 36">
                 <rect height="20" rx="5" width="10" x="13" y="3"></rect>
                 <path d="M8 16v3a10 10 0 0 0 20 0v-3M18 29v5M12 34h12M16 8h4M16 12h4M16 16h4"></path>
-            </svg><span>ARQUIVO<br /><b>DE CASOS</b></span></a>
-        <nav aria-label="Navegação principal"><a href="#historia">O caso</a><a href="#dossie">Por dentro</a><a
-                href="#duvidas">Dúvidas</a></nav><a class="header-cta" data-checkout="kiwify"
-            href="https://pay.kiwify.com.br/8L6KHYg">Abrir investigação <span>↗</span></a>
+            </svg>
+            <span>ARQUIVO<b>DE CASOS</b></span>
+        </a>
+        <nav aria-label="Navegação principal">
+            <a href="#historia">O caso</a>
+            <a href="#suspeitos">Suspeitos</a>
+            <a href="#dossie">Por dentro</a>
+            <a href="#oferta">O que vem</a>
+            <a href="#duvidas">Dúvidas</a>
+        </nav>
+        <a class="btn btn-sm" data-checkout="kiwify" href="https://pay.kiwify.com.br/8L6KHYg">Comprar · R$ 29,90</a>
     </header>
-    <main id="home-view">
-        <section class="hero wrap" id="inicio">
-            <div><span class="eyebrow"><i></i> CASO 017 / RÁDIO FAROL</span>
-                <h1>A voz estava no ar.<br /><em>O crime, fora<br />do roteiro.</em></h1>
-                <p class="lead">Uma noite em casa. Quatro suspeitos. Uma história que só faz sentido quando vocês juntam
-                    as provas.</p>
-                <p class="product-name">SILÊNCIO NA ESTAÇÃO <span>Jogo de investigação em PDF</span></p><a
-                    class="button" data-checkout="kiwify" href="https://pay.kiwify.com.br/8L6KHYg">Quero investigar
-                    <span>↗</span></a>
-                <div class="offer-pricing"><span class="reference-price"><span>Preço após a promoção</span>
-                        <s>R$ 59,90</s></span><span class="current-price"><span>Agora</span> <strong>R$
-                            29,90</strong></span><span class="price-note">Pagamento único</span></div>
-                <div class="micro"><span>1 a 4 jogadores</span><span>Para adultos</span><span>Investigação em PDF</span>
+
+    <main id="conteudo">
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+            <div class="hero-inner wrap">
+                <div class="hero-copy">
+                    <span class="label label-light"><i class="rec" aria-hidden="true"></i> CASO 017 · RÁDIO FAROL ·
+                        PORTO BRUMA</span>
+                    <h1>A voz estava no ar.<br /><em>O crime, fora do roteiro.</em></h1>
+                    <p class="lead">Um <strong>jogo de investigação em PDF</strong> para imprimir e resolver em casa.
+                        Uma noite, quatro suspeitos e 18 evidências que só fazem sentido quando vocês juntam as peças.
+                    </p>
+
+                    <ul class="hero-points">
+                        <li>Para jogar <b>a dois, com amigos ou sozinho</b> (1 a 4 pessoas)</li>
+                        <li>Ninguém precisa saber a resposta: <b>todos investigam</b></li>
+                        <li>Dicas graduais e solução completa <b>já incluídas</b></li>
+                    </ul>
+
+                    <div class="hero-buy">
+                        <div class="price">
+                            <span class="price-old">De <s>R$ 59,90</s></span>
+                            <span class="price-now"><small>por</small> R$ 29,90</span>
+                            <span class="price-note">Pagamento único · sem mensalidade</span>
+                        </div>
+                        <a class="btn btn-lg" data-checkout="kiwify" href="https://pay.kiwify.com.br/8L6KHYg">Quero abrir o caso
+                            <span aria-hidden="true">→</span></a>
+                    </div>
+
+                    <ul class="trust" aria-label="Garantias da compra">
+                        <li><svg aria-hidden="true" viewBox="0 0 24 24">
+                                <path d="M4 6h16v12H4zM4 7l8 6 8-6" />
+                            </svg>Acesso imediato por e-mail</li>
+                        <li><svg aria-hidden="true" viewBox="0 0 24 24">
+                                <path d="M6 11V8a6 6 0 0 1 12 0v3M5 11h14v10H5z" />
+                            </svg>Compra segura via Kiwify</li>
+                        <li><svg aria-hidden="true" viewBox="0 0 24 24">
+                                <path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM8.5 12l2.5 2.5 4.5-5" />
+                            </svg>Garantia de 7 dias</li>
+                    </ul>
+                </div>
+
+                <div class="hero-art" aria-hidden="true">
+                    <div class="desk">
+                        <img class="doc doc-back" src="images/planta.png" alt="" width="857" height="1109" />
+                        <img class="doc doc-mid" src="images/suspeitos.jpg" alt="" width="857" height="1109" />
+                        <img class="doc doc-front" src="images/capa.png" alt="" width="857" height="1109" />
+                        <div class="polaroid"><img src="images/retrato-3.jpg" alt="" width="600" height="600" /><span>M.
+                                LUZ?</span></div>
+                        <div class="stamp">CONFIDENCIAL</div>
+                        <div class="case-tag">017 <span>ARQUIVO<br />ABERTO</span></div>
+                    </div>
                 </div>
             </div>
-            <div class="scene"><span class="scene-label">EVIDÊNCIAS EM ANÁLISE</span><img
-                    alt="Planta da Rádio Farol incluída no jogo" class="paper back" src="images/planta.png" /><img
-                    alt="Capa real do PDF Silêncio na Estação" class="paper front" src="images/capa.png" />
-                <div class="case-tag">017 <span>ARQUIVO<br />ABERTO</span></div>
-                <div class="scene-footer"><span>PORTO BRUMA · 18 OUT 2026</span><span>CONFIDENCIAL</span></div>
+
+            <div class="facts wrap" role="list">
+                <div role="listitem"><b>4</b><span>PDFs completos</span></div>
+                <div role="listitem"><b>35</b><span>páginas de caso</span></div>
+                <div role="listitem"><b>18</b><span>evidências para cruzar</span></div>
+                <div role="listitem"><b>3</b><span>etapas de investigação</span></div>
             </div>
         </section>
-        <div class="facts"><span><b>35</b> páginas de conteúdo</span><span><b>18</b> evidências para
-                cruzar</span><span><b>03</b> etapas de investigação</span><span><b>01</b> caso completo</span></div>
-        <section class="story wrap" id="historia">
-            <div><span class="eyebrow">O QUE ACONTECEU NAQUELA NOITE?</span>
-                <h2>Alguém queria<br />o silêncio.<br /><em>Você vai querer<br />respostas.</em></h2>
-            </div>
-            <div>
-                <div class="time">21:16 <span>UMA VOZ<br />NO RÁDIO.</span></div>
-                <p>Na noite de aniversário da Rádio Farol, Leon Azevedo prometeu abrir as contas da emissora. Minutos
-                    depois, foi encontrado morto no arquivo.</p>
-                <p>A estranheza? Sua voz ainda havia sido ouvida na transmissão. E quatro pessoas dentro da rádio tinham
-                    algo a esconder.</p>
-                <blockquote>“A Farol pertence a quem nos escuta.<br />Daqui a pouco, vamos abrir as contas.”
-                </blockquote>
-                <p>Agora, os documentos estão na sua mesa. Cabe a vocês descobrir quem está mentindo e provar por quê.
-                </p>
+
+        <!-- PARA QUEM -->
+        <section class="for wrap reveal" aria-labelledby="para-quem">
+            <span class="label">A PRÓXIMA NOITE PODE SER DIFERENTE</span>
+            <h2 id="para-quem">Troque o “o que vamos ver?”<br /><em>por “quem foi?”.</em></h2>
+            <div class="for-grid">
+                <article>
+                    <span class="for-ico" aria-hidden="true">♥</span>
+                    <h3>Programa a dois</h3>
+                    <p>Uma noite diferente em casa, sem tela ligada: conversa, desconfiança e muita teoria.</p>
+                </article>
+                <article>
+                    <span class="for-ico" aria-hidden="true">☕</span>
+                    <h3>Encontro com amigos</h3>
+                    <p>Até quatro investigadores na mesa, cada um defendendo sua suspeita até a acusação final.</p>
+                </article>
+                <article>
+                    <span class="for-ico" aria-hidden="true">✎</span>
+                    <h3>Desafio solo</h3>
+                    <p>Para quem gosta de ler, anotar e montar a linha do tempo no próprio ritmo.</p>
+                </article>
+                <article>
+                    <span class="for-ico" aria-hidden="true">✉</span>
+                    <h3>Presente criativo</h3>
+                    <p>Imprima o dossiê, feche num envelope e entregue um mistério para quem ama true crime e enigmas.</p>
+                </article>
             </div>
         </section>
-        <section class="suspects">
+
+        <!-- HISTÓRIA -->
+        <section class="story" id="historia">
+            <div class="wrap story-grid">
+                <div class="story-head reveal">
+                    <span class="label label-light">O QUE ACONTECEU NAQUELA NOITE?</span>
+                    <h2>Alguém queria o silêncio.<br /><em>Você vai querer respostas.</em></h2>
+                    <div class="victim">
+                        <span class="victim-tag">VÍTIMA</span>
+                        <strong>Leon Azevedo</strong>
+                        <span>Encontrado no arquivo da Rádio Farol · 18 OUT 2026</span>
+                    </div>
+                </div>
+                <div class="story-body reveal">
+                    <div class="time"><span class="time-num">21:16</span><span class="time-label">UMA VOZ<br />NO
+                            AR.</span></div>
+                    <p>Na noite de aniversário da Rádio Farol, Leon Azevedo prometeu abrir as contas da emissora.
+                        Minutos depois, foi encontrado morto no arquivo.</p>
+                    <p>A estranheza? <strong>Sua voz ainda foi ouvida na transmissão.</strong> E quatro pessoas dentro
+                        da rádio tinham algo a esconder.</p>
+                    <blockquote>“A Farol pertence a quem nos escuta. Daqui a pouco, vamos abrir as contas.”
+                        <cite>Leon Azevedo, ao vivo</cite>
+                    </blockquote>
+                    <p>Agora, os documentos estão na sua mesa. Cabe a vocês descobrir quem está mentindo e
+                        <strong>provar por quê</strong>.</p>
+                    <a class="btn btn-ghost-light" data-checkout="kiwify" href="https://pay.kiwify.com.br/8L6KHYg">Assumir o caso
+                        por R$ 29,90 <span aria-hidden="true">→</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SUSPEITOS -->
+        <section class="suspects" id="suspeitos">
             <div class="wrap">
-                <div class="heading">
-                    <div><span class="eyebrow">PESSOAS DE INTERESSE</span>
+                <div class="section-head reveal">
+                    <div>
+                        <span class="label">PESSOAS DE INTERESSE</span>
                         <h2>Todo mundo tem<br /><em>uma versão.</em></h2>
                     </div>
-                    <p>Nenhum rosto entrega a resposta.<br />Os documentos, talvez.</p>
+                    <p>Todos discutiram com Leon naquela semana. Nenhum rosto entrega a resposta. Os documentos, talvez.
+                    </p>
                 </div>
                 <div class="suspect-grid">
-                    <article>
-                        <div aria-label="Retrato fictício de Clara Vilar" class="portrait p0" role="img"><span>01</span>
-                        </div><span class="eyebrow">A DIRETORA</span>
+                    <article class="suspect reveal">
+                        <figure><img src="images/retrato-1.jpg" alt="Retrato fictício de Clara Vilar" width="600"
+                                height="600" loading="lazy" /><span class="num">01</span></figure>
+                        <span class="role">A DIRETORA</span>
                         <h3>Clara Vilar</h3>
-                        <p>Ela conhece cada conta.</p>
+                        <p>Administra os recursos. Conhece cada conta da emissora.</p>
                     </article>
-                    <article>
-                        <div aria-label="Retrato fictício de Davi Rocha" class="portrait p1" role="img"><span>02</span>
-                        </div><span class="eyebrow">O TÉCNICO</span>
+                    <article class="suspect reveal">
+                        <figure><img src="images/retrato-2.jpg" alt="Retrato fictício de Davi Rocha" width="600"
+                                height="600" loading="lazy" /><span class="num">02</span></figure>
+                        <span class="role">O TÉCNICO</span>
                         <h3>Davi Rocha</h3>
-                        <p>Ele mantém o sinal no ar.</p>
+                        <p>Mantém o sinal no ar. Sabe exatamente o que vai para a transmissão.</p>
                     </article>
-                    <article>
-                        <div aria-label="Retrato fictício de Marina Luz" class="portrait p2" role="img"><span>03</span>
-                        </div><span class="eyebrow">A LOCUTORA</span>
+                    <article class="suspect reveal">
+                        <figure><img src="images/retrato-3.jpg" alt="Retrato fictício de Marina Luz" width="600"
+                                height="600" loading="lazy" /><span class="num">03</span></figure>
+                        <span class="role">A LOCUTORA</span>
                         <h3>Marina Luz</h3>
-                        <p>Ela tem uma reputação a defender.</p>
+                        <p>Produz o jornal. Tem uma reputação a defender.</p>
                     </article>
-                    <article>
-                        <div aria-label="Retrato fictício de Bento Reis" class="portrait p3" role="img"><span>04</span>
-                        </div><span class="eyebrow">O PATROCINADOR</span>
+                    <article class="suspect reveal">
+                        <figure><img src="images/retrato-4.jpg" alt="Retrato fictício de Bento Reis" width="600"
+                                height="600" loading="lazy" /><span class="num">04</span></figure>
+                        <span class="role">O PATROCINADOR</span>
                         <h3>Bento Reis</h3>
-                        <p>Ele quer saber para onde foi o dinheiro.</p>
+                        <p>Financia parte da programação. Quer saber para onde foi o dinheiro.</p>
                     </article>
                 </div>
-                <p class="fine">Personagens fictícios. Retratos ilustrativos do próprio produto.</p>
+                <p class="fine">Personagens fictícios. Retratos ilustrativos do próprio material.</p>
             </div>
         </section>
+
+        <!-- AMOSTRAS -->
         <section class="preview wrap" id="dossie">
-            <div class="preview-art"><img alt="Capa real do dossiê" id="sample-img" src="images/capa.png" /><button
-                    id="zoom">Ampliar página ↗</button></div>
-            <div><span class="eyebrow">AMOSTRAS REAIS, SEM SPOILERS</span>
+            <div class="preview-art reveal">
+                <div class="preview-frame">
+                    <img id="sample-img" src="images/capa.png" alt="Capa do dossiê; página real do PDF" width="857"
+                        height="1109" loading="lazy" />
+                </div>
+                <button class="zoom" id="zoom" type="button"><svg aria-hidden="true" viewBox="0 0 24 24">
+                        <path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM14.5 14.5 20 20M10 7v6M7 10h6" />
+                    </svg>Ampliar página</button>
+            </div>
+            <div class="preview-copy reveal">
+                <span class="label">PÁGINAS REAIS, SEM SPOILERS</span>
                 <h2>Não é só ler.<br /><em>É ligar os pontos.</em></h2>
                 <p>Espalhe os documentos, confronte versões e monte a linha do tempo. Uma declaração pode parecer
                     convincente. Até vocês encontrarem o registro que não combina com ela.</p>
-                <div aria-label="Escolha uma amostra" class="sample-tabs"><button aria-pressed="true"
-                        data-sample="0"><span>01</span>O dossiê<b>↗</b></button><button aria-pressed="false"
-                        data-sample="1"><span>02</span>Os suspeitos<b>↗</b></button><button aria-pressed="false"
-                        data-sample="2"><span>03</span>A planta da rádio<b>↗</b></button><button aria-pressed="false"
-                        data-sample="3"><span>04</span>Sua acusação<b>↗</b></button></div>
-                <p aria-live="polite" class="fine" id="sample-caption">O ponto de partida da investigação.</p>
-                <p class="fine">Páginas reais do material. Impressão não incluída.</p>
+                <div class="sample-tabs" role="group" aria-label="Escolha uma amostra">
+                    <button type="button" aria-pressed="true" data-sample="0"><span>01</span>O dossiê<small>O ponto de
+                            partida</small></button>
+                    <button type="button" aria-pressed="false" data-sample="1"><span>02</span>Os suspeitos<small>Quatro
+                            versões</small></button>
+                    <button type="button" aria-pressed="false" data-sample="2"><span>03</span>A planta da
+                        rádio<small>Quem esteve onde</small></button>
+                    <button type="button" aria-pressed="false" data-sample="3"><span>04</span>Sua acusação<small>Autor,
+                            motivo e provas</small></button>
+                </div>
+                <p aria-live="polite" class="caption" id="sample-caption">O ponto de partida da investigação.</p>
             </div>
         </section>
-        <section class="how wrap"><span class="eyebrow">A PRÓXIMA NOITE PODE SER DIFERENTE</span>
-            <h2>Troque o “o que vamos ver?”<br /><em>por “quem foi?”.</em></h2>
-            <div class="steps">
-                <article><span>01</span>
-                    <h3>Prepare a mesa</h3>
-                    <p>Leia o guia e abra o dossiê. Imprima as páginas ou leia na tela e faça suas anotações em papel.
-                    </p>
-                </article>
-                <article><span>02</span>
-                    <h3>Investiguem juntos</h3>
-                    <p>Avancem pelas três etapas. Comparem pistas, desconfiem das versões e usem dicas quando
-                        precisarem.</p>
-                </article>
-                <article><span>03</span>
-                    <h3>Façam a acusação</h3>
-                    <p>Registrem o autor, o motivo e as provas. Só depois abram a solução para conferir o raciocínio.
-                    </p>
-                </article>
+
+        <!-- COMO FUNCIONA -->
+        <section class="how">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <div>
+                        <span class="label">COMO FUNCIONA</span>
+                        <h2>Da compra à acusação<br /><em>em três passos.</em></h2>
+                    </div>
+                    <p>Sem tabuleiro, sem app, sem cadastro. Você recebe os arquivos e a investigação começa.</p>
+                </div>
+                <ol class="steps">
+                    <li class="reveal"><span class="step-n">01</span>
+                        <h3>Receba e prepare a mesa</h3>
+                        <p>Os PDFs chegam no seu e-mail logo após a aprovação do pagamento. Imprima o dossiê ou leia na
+                            tela e anote no papel.</p>
+                    </li>
+                    <li class="reveal"><span class="step-n">02</span>
+                        <h3>Investiguem juntos</h3>
+                        <p>Avancem pelas três etapas, comparem pistas e desconfiem das versões. Travou? Use as dicas
+                            graduais, sem estragar a surpresa.</p>
+                    </li>
+                    <li class="reveal"><span class="step-n">03</span>
+                        <h3>Façam a acusação</h3>
+                        <p>Registrem autor, motivo e provas. Só então abram a solução lacrada para conferir o
+                            raciocínio.</p>
+                    </li>
+                </ol>
+                <div class="need reveal">
+                    <strong>Você só vai precisar de:</strong>
+                    <span>Impressora <em>(opcional)</em></span>
+                    <span>Caneta e papel</span>
+                    <span>Uma noite livre</span>
+                    <span>Desconfiança</span>
+                </div>
             </div>
-            <div class="quiet">Para jogar a dois, sozinho ou em até quatro pessoas. Todos investigam. Ninguém precisa
-                conhecer a solução antes.</div>
         </section>
-        <section class="offer">
+
+        <!-- OFERTA -->
+        <section class="offer" id="oferta">
             <div class="wrap offer-grid">
-                <div><span class="eyebrow">UM CASO. DO COMEÇO AO DESFECHO.</span>
+                <div class="offer-copy reveal">
+                    <span class="label label-light">UM CASO. DO COMEÇO AO DESFECHO.</span>
                     <h2>O arquivo completo<br /><em>vai para a sua mesa.</em></h2>
-                    <p>Instruções, investigação, ajuda e resposta. Tudo o que você precisa para conduzir o caso está no
-                        produto principal.</p>
-                    <div class="files">
-                        <div><span>01</span>
-                            <section>
+                    <p>Instruções, investigação, ajuda e resposta. Tudo o que você precisa para conduzir o caso, sem
+                        comprar nada além.</p>
+                    <ul class="files">
+                        <li><span class="f-n">01</span>
+                            <div>
                                 <h3>Comece aqui</h3>
                                 <p>3 páginas · preparação e regras</p>
-                            </section><b>PDF</b>
-                        </div>
-                        <div><span>02</span>
-                            <section>
+                            </div><b>PDF</b>
+                        </li>
+                        <li><span class="f-n">02</span>
+                            <div>
                                 <h3>Dossiê do caso</h3>
                                 <p>23 páginas · suspeitos, cartas, registros e folhas de investigação</p>
-                            </section><b>PDF</b>
-                        </div>
-                        <div><span>03</span>
-                            <section>
+                            </div><b>PDF</b>
+                        </li>
+                        <li><span class="f-n">03</span>
+                            <div>
                                 <h3>Dicas graduais</h3>
                                 <p>4 páginas · ajuda opcional em três níveis</p>
-                            </section><b>PDF</b>
-                        </div>
-                        <div><span>04</span>
-                            <section>
+                            </div><b>PDF</b>
+                        </li>
+                        <li><span class="f-n">04</span>
+                            <div>
                                 <h3>Solução lacrada</h3>
                                 <p>5 páginas · explicação das provas e desfecho</p>
-                            </section><b>PDF</b>
-                        </div>
-                    </div>
+                            </div><b>PDF</b>
+                        </li>
+                    </ul>
                 </div>
-                <aside class="price-card"><span class="eyebrow">SILÊNCIO NA ESTAÇÃO</span>
-                    <h3>Sua próxima<br />investigação.</h3>
-                    <div class="offer-saving"><span class="discount-badge">OFERTA ESPECIAL</span></div>
-                    <div class="offer-pricing"><span class="reference-price"><span>Preço após a promoção</span>
-                            <s>R$ 59,90</s></span><span class="current-price"><span>Agora</span> <strong>R$
-                                29,90</strong></span><span class="price-note">Pagamento único</span></div>
-                    <p>Oferta especial · pagamento único</p>
-                    <ul>
+
+                <aside class="price-card reveal" aria-labelledby="price-title">
+                    <div class="ribbon">PREÇO DE LANÇAMENTO</div>
+                    <span class="label">SILÊNCIO NA ESTAÇÃO · CASO 017</span>
+                    <h3 id="price-title">Sua próxima investigação.</h3>
+                    <div class="price price-big">
+                        <span class="price-old">De <s>R$ 59,90</s> <em class="save">-50%</em></span>
+                        <span class="price-now"><small>por</small> R$ 29,90</span>
+                        <span class="price-note">Pagamento único · acesso imediato</span>
+                    </div>
+                    <ul class="checks">
                         <li>4 PDFs completos em português</li>
                         <li>35 páginas de conteúdo</li>
                         <li>Para 1 a 4 jogadores adultos</li>
-                        <li>Dicas e solução já incluídas</li>
-                    </ul><a class="button" data-checkout="kiwify" href="https://pay.kiwify.com.br/8L6KHYg">Quero abrir o
-                        caso <span>↗</span></a>
-                    <p class="fine">Produto digital. Nenhum item físico será enviado. Pagamento no checkout da Kiwify.
-                    </p>
+                        <li>Dicas graduais e solução incluídas</li>
+                        <li>Imprima quantas vezes quiser</li>
+                    </ul>
+                    <a class="btn btn-lg btn-block" data-checkout="kiwify" href="https://pay.kiwify.com.br/8L6KHYg">Quero abrir o
+                        caso <span aria-hidden="true">→</span></a>
+                    <div class="pay">
+                        <span>Pix</span><span>Cartão de crédito</span><span>Checkout seguro Kiwify</span>
+                    </div>
+                    <p class="fine">Produto digital. Nenhum item físico será enviado.</p>
                 </aside>
             </div>
         </section>
-        <section class="faq wrap" id="duvidas">
-            <div><span class="eyebrow">ANTES DE ABRIR O ARQUIVO</span>
-                <h2>Ainda tem<br /><em>alguma dúvida?</em></h2>
-            </div>
+
+        <!-- GARANTIA -->
+        <section class="guarantee wrap reveal" aria-labelledby="garantia">
+            <div class="seal" aria-hidden="true"><b>7</b><span>DIAS</span></div>
             <div>
+                <h2 id="garantia">Risco zero para o investigador.</h2>
+                <p>Se não gostar do caso, peça o reembolso em até 7 dias após a compra, direto pela Kiwify. Sem
+                    perguntas e sem burocracia.</p>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq wrap" id="duvidas">
+            <div class="reveal">
+                <span class="label">ANTES DE ABRIR O ARQUIVO</span>
+                <h2>Ainda tem<br /><em>alguma dúvida?</em></h2>
+                <p class="faq-aside">Não encontrou sua resposta? Fale com o suporte pelo e-mail que chega junto com a
+                    compra.</p>
+            </div>
+            <div class="faq-list">
                 <details>
-                    <summary>Preciso imprimir tudo?<span>+</span></summary>
-                    <p>Não. Você pode ler na tela e usar papel para anotações. Para a experiência de mesa, imprima o
-                        dossiê. Na impressão, selecione a opção de ajustar à folha A4.</p>
+                    <summary>Como recebo o jogo?<span aria-hidden="true"></span></summary>
+                    <p>Ao clicar em comprar, você vai para o checkout seguro da Kiwify. Após a aprovação do pagamento, o
+                        acesso aos PDFs é enviado para o e-mail informado na compra. Confira o endereço antes de
+                        concluir.</p>
                 </details>
                 <details>
-                    <summary>Alguém precisa interpretar um personagem?<span>+</span></summary>
-                    <p>Não. Todos são investigadores. Ninguém precisa representar um suspeito nem atuar como mestre.</p>
+                    <summary>Preciso imprimir tudo?<span aria-hidden="true"></span></summary>
+                    <p>Não. Dá para ler na tela e usar papel para anotações. Para a experiência completa de mesa,
+                        imprima o dossiê, selecionando a opção “ajustar à folha A4”.</p>
                 </details>
                 <details>
-                    <summary>Quanto tempo leva?<span>+</span></summary>
-                    <p>O ritmo depende da leitura e da conversa do grupo. A duração ainda será medida em testes com
-                        jogadores. Reserve uma sessão tranquila, sem cronômetro.</p>
+                    <summary>Quantas pessoas podem jogar?<span aria-hidden="true"></span></summary>
+                    <p>De 1 a 4 jogadores. Funciona muito bem a dois e também como desafio solo. Todos são
+                        investigadores: ninguém precisa interpretar um suspeito nem atuar como mestre.</p>
                 </details>
                 <details>
-                    <summary>Preciso comprar extras para resolver?<span>+</span></summary>
-                    <p>Não. Todas as evidências, dicas e solução estão no caso principal. Os complementos são histórias
-                        independentes e opcionais.</p>
+                    <summary>Quanto tempo leva?<span aria-hidden="true"></span></summary>
+                    <p>Depende do ritmo de leitura e da conversa do grupo. Reserve uma noite tranquila: o caso foi
+                        pensado para ser resolvido em uma sessão, sem cronômetro.</p>
                 </details>
                 <details>
-                    <summary>Como vou receber e pagar?<span>+</span></summary>
-                    <p>Ao clicar em comprar, você vai para o checkout da Kiwify, na mesma aba. Após a aprovação do
-                        pagamento, o acesso ao conteúdo é enviado para o e-mail informado na compra. Confira seu
-                        endereço de e-mail antes de concluir.</p>
+                    <summary>É difícil? E se a gente travar?<span aria-hidden="true"></span></summary>
+                    <p>O caso é desafiador, mas justo: todas as pistas estão nos documentos. Se travarem, o PDF de dicas
+                        tem ajuda em três níveis, do empurrãozinho à pista quase direta.</p>
                 </details>
                 <details>
-                    <summary>Posso jogar novamente?<span>+</span></summary>
-                    <p>Sim, mas a surpresa do mesmo caso será menor depois de conhecer a solução. A experiência é
+                    <summary>Preciso comprar algo a mais para resolver?<span aria-hidden="true"></span></summary>
+                    <p>Não. Todas as evidências, dicas e a solução estão no caso principal. Os complementos são
+                        histórias independentes e opcionais.</p>
+                </details>
+                <details>
+                    <summary>Posso jogar novamente?<span aria-hidden="true"></span></summary>
+                    <p>Pode, mas a surpresa do mesmo caso será menor depois de conhecer a solução. A experiência é
                         especialmente indicada para a primeira investigação.</p>
                 </details>
+                <details>
+                    <summary>E se eu não gostar?<span aria-hidden="true"></span></summary>
+                    <p>Você tem 7 dias de garantia. Basta solicitar o reembolso pela Kiwify dentro do prazo.</p>
+                </details>
             </div>
         </section>
-        <section class="last"><span class="eyebrow">A TRANSMISSÃO TERMINOU. A INVESTIGAÇÃO, NÃO.</span>
-            <h2>A próxima pista<br /><em>está com vocês.</em></h2>
-            <div class="offer-pricing"><span class="reference-price"><span>Preço após a promoção</span> <s>R$
-                        59,90</s></span><span class="current-price"><span>Agora</span> <strong>R$
-                        29,90</strong></span><span class="price-note">Pagamento único</span></div><a class="button"
-                data-checkout="kiwify" href="https://pay.kiwify.com.br/8L6KHYg">Quero aproveitar a oferta
-                <span>↗</span></a>
+
+        <!-- CTA FINAL -->
+        <section class="last">
+            <div class="wrap reveal">
+                <span class="label label-light">A TRANSMISSÃO TERMINOU. A INVESTIGAÇÃO, NÃO.</span>
+                <h2>A próxima pista<br /><em>está com vocês.</em></h2>
+                <div class="price price-center">
+                    <span class="price-old">De <s>R$ 59,90</s></span>
+                    <span class="price-now"><small>por</small> R$ 29,90</span>
+                </div>
+                <a class="btn btn-lg" data-checkout="kiwify" href="https://pay.kiwify.com.br/8L6KHYg">Quero investigar agora
+                    <span aria-hidden="true">→</span></a>
+                <p class="last-note">Acesso imediato · Pagamento único · Garantia de 7 dias</p>
+            </div>
         </section>
     </main>
-    <footer><a class="brand" href="#inicio">ARQUIVO<br />DE CASOS</a>
-        <p>Histórias fictícias. Investigações para compartilhar.<br /><span>Edição em português · Jogo de investigação
-                em PDF</span></p>
-        <div><button data-modal="legal">Informações da compra</button><button data-modal="privacy">Privacidade</button>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="#inicio"><span>ARQUIVO<b>DE CASOS</b></span></a>
+            <p>Histórias fictícias. Investigações para compartilhar.<br /><span>Edição em português · Jogo de
+                    investigação em PDF</span></p>
+            <div class="footer-links">
+                <button type="button" data-modal="legal">Informações da compra</button>
+                <button type="button" data-modal="privacy">Privacidade</button>
+            </div>
         </div>
     </footer>
 
-    <dialog id="modal"><button aria-label="Fechar" id="close-modal">×</button>
+    <!-- Barra de compra fixa (aparece ao rolar) -->
+    <div class="sticky-buy" id="sticky-buy" aria-hidden="true">
+        <div>
+            <span class="sb-title">Silêncio na Estação</span>
+            <span class="sb-price"><s>R$ 59,90</s> <b>R$ 29,90</b></span>
+        </div>
+        <a class="btn" data-checkout="kiwify" href="https://pay.kiwify.com.br/8L6KHYg" tabindex="-1">Comprar <span
+                aria-hidden="true">→</span></a>
+    </div>
+
+    <dialog id="modal">
+        <button aria-label="Fechar" id="close-modal" type="button">×</button>
         <div id="modal-content"></div>
     </dialog>
-    <script src="app.js"></script>
+    <script src="app.js?v=3"></script>
+
+    <!-- Roleta de oferta: abre ao clicar em qualquer botão de compra -->
     <dialog id="roleta-oferta" aria-labelledby="titulo-giro">
         <div class="confetes" aria-hidden="true"></div>
         <div class="etapa-giro"><span class="selo">ARQUIVO DE CASOS</span>
@@ -323,19 +536,19 @@
                 <p>Uma gravação foi trocada minutos antes de uma entrevista. Quem ficou com a original?</p>
                 <div class="paginas">
                     <img src="images/fita-2.jpg" alt="Ocorrência do caso">
-                    <img src="images/fita-1.jpg"
-                        alt="Capa do dossiê A Fita Desaparecida">
+                    <img src="images/fita-1.jpg" alt="Capa do dossiê A Fita Desaparecida">
                     <img src="images/fita-3.jpg" alt="Fichas dos suspeitos">
                 </div>
                 <p>Leve este caso com <strong>Silêncio na Estação</strong> por mais
-                    <strong style="display: block; margin-top: 4px; font-size: 20px; line-height: 1.3; white-space: nowrap; color: #15583d;">R$&nbsp;12,99</strong>
+                    <strong class="roleta-extra">R$&nbsp;12,99</strong>
                 </p>
                 <a class="combo">Quero os dois casos · R$ 42,89</a>
-                <a class="pular" href="https://pay.kiwify.com.br/8L6KHYg">Continuar só com Silêncio na Estação · R$ 29,90</a>
+                <a class="pular" href="https://pay.kiwify.com.br/8L6KHYg">Continuar só com Silêncio na Estação · R$
+                    29,90</a>
             </div>
         </div>
     </dialog>
-    <script src="roleta.js"></script>
+    <script src="roleta.js?v=3"></script>
 </body>
 
 </html>

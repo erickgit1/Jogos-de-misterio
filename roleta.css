@@ -237,3 +237,13 @@
 #roleta-oferta .confetes {
     z-index: 2
 }
+/* Harmoniza a roleta com o visual novo da LP */
+#roleta-oferta { font-family: var(--f-body); border-radius: 12px; border-color: var(--line); background: var(--paper); }
+#roleta-oferta h2 { font-family: var(--f-display); font-weight: 400; color: var(--ink); }
+#roleta-oferta p, #roleta-oferta .pular { font-family: var(--f-body); }
+#roleta-oferta .selo { font-family: var(--f-mono); color: var(--rust); }
+#roleta-oferta .etapa-giro { border-top-color: var(--rust); }
+#roleta-oferta .girar, #roleta-oferta .combo { background: var(--rust); font-family: var(--f-body); border-radius: 6px; box-shadow: 0 10px 24px -10px #a8452c99; transition: background .2s; }
+#roleta-oferta .girar:hover, #roleta-oferta .combo:hover { background: var(--rust-dark); }
+#roleta-oferta .prazo { background: var(--night-2); font-family: var(--f-body); }
+#roleta-oferta .roleta-extra { display: block; margin-top: 4px; font: 600 24px/1.3 var(--f-display); white-space: nowrap; color: var(--rust); }
