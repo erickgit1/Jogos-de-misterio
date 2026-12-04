@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Inter:wght@400;500;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
-<link href="funil.css?v=1" rel="stylesheet" />
+<link href="funil.css?v=2" rel="stylesheet" />
 <link href="favicon.svg" rel="icon" />
 </head>
 <body>
@@ -46,6 +46,7 @@
     <div class="trust"><span>Pagamento seguro Cakto</span><span>Garantia de 7 dias</span></div>
   </section>
 </main>
+<div class="jump" aria-hidden="true"><div><b>R$ 14,90</b><small>O Último Hóspede</small></div><a href="#oferta" tabindex="-1">Ver oferta ↓</a></div>
 <footer><div class="wrap">Jogos de investigação em PDF · histórias, pessoas e instituições fictícias.</div></footer>
 <style>
   cakto-upsell-buttons{display:grid;gap:12px;justify-items:center;width:100%}
@@ -53,5 +54,10 @@
   cakto-upsell-reject::part(button){background:none;color:#4d5a54;font:400 14px "Inter",system-ui,sans-serif;text-decoration:underline}
 </style>
 <script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+<script>
+(function(){var bar=document.querySelector('.jump'),t=document.querySelector('.offer');if(!bar||!t||!('IntersectionObserver' in window))return;
+new IntersectionObserver(function(e){bar.classList.toggle('off',e[0].isIntersecting)},{threshold:.15}).observe(t);
+bar.querySelector('a').addEventListener('click',function(ev){ev.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})});})();
+</script>
 </body>
 </html>

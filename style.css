@@ -412,7 +412,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .site-footer p { font-size: 14px; margin: 0; line-height: 1.7; }
 .site-footer p span { opacity: .7; }
 .footer-links { display: flex; gap: 22px; }
-.footer-links button { font-size: 14px; text-decoration: underline; text-underline-offset: 3px; color: var(--cream); }
+.footer-links button { font-size: 14px; padding: 10px 0; text-decoration: underline; text-underline-offset: 3px; color: var(--cream); }
 
 /* ---------- Barra fixa de compra ---------- */
 .sticky-buy {
