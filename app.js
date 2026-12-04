@@ -97,3 +97,24 @@ if ('IntersectionObserver' in window) {
     }, { threshold: 0.15 });
     hideZones.forEach(z => z && zoneIO.observe(z));
 })();
+
+/* ---------- Oferta de 30% OFF quando a pessoa volta do checkout ---------- */
+(() => {
+    const d = $('#volta');
+    if (!d || !d.showModal) return;
+    const S = window.sessionStorage;
+    $$('[data-checkout]').forEach(a => a.addEventListener('click', () => {
+        try { if (!a.dataset.oferta) S.setItem('foi-checkout', '1'); } catch (e) {}
+    }));
+    const abrir = () => {
+        try {
+            if (S.getItem('foi-checkout') !== '1' || S.getItem('volta-vista')) return;
+            S.setItem('foi-checkout', '0');
+            S.setItem('volta-vista', '1');
+        } catch (e) { return; }
+        setTimeout(() => { if (!d.open) d.showModal(); }, 350);
+    };
+    window.addEventListener('pageshow', abrir);
+    $$('#volta [data-fecha]').forEach(b => b.addEventListener('click', () => d.close()));
+    d.addEventListener('click', e => { if (e.target === d) d.close(); });
+})();

@@ -28,7 +28,7 @@
         href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
         rel="stylesheet" />
     <link rel="preload" as="image" href="images/capa.png" />
-    <link href="style.css?v=4" rel="stylesheet" />
+    <link href="style.css?v=5" rel="stylesheet" />
     <link href="favicon.svg" rel="icon" />
 </head>
 
@@ -106,8 +106,7 @@
                         <img class="doc doc-back" src="images/planta.png" alt="" width="857" height="1109" />
                         <img class="doc doc-mid" src="images/suspeitos.jpg" alt="" width="857" height="1109" />
                         <img class="doc doc-front" src="images/capa.png" alt="" width="857" height="1109" />
-                        <div class="polaroid"><img src="images/retrato-3.jpg" alt="" width="600" height="600" /><span>M.
-                                LUZ?</span></div>
+                        <div class="polaroid polaroid-vitima"><img src="images/retrato-vitima.jpg" alt="" width="600" height="600" /><span><small>VÍTIMA</small>Leon Azevedo</span></div>
                         <div class="stamp">CONFIDENCIAL</div>
                         <div class="case-tag">017 <span>ARQUIVO<br />ABERTO</span></div>
                     </div>
@@ -454,11 +453,21 @@
                 aria-hidden="true">→</span></a>
     </div>
 
+    <dialog id="volta" class="volta" aria-labelledby="volta-t">
+        <button aria-label="Fechar" class="volta-x" type="button" data-fecha>×</button>
+        <p class="volta-kicker">Espera, detetive</p>
+        <h2 id="volta-t">Não deixe o caso <em>esfriar.</em></h2>
+        <p class="volta-txt">Liberamos uma condição só para você terminar agora: <b>30% OFF</b> no Silêncio na Estação.</p>
+        <p class="volta-preco"><s>R$ 29,90</s> <b>R$ 20,93</b></p>
+        <a class="btn btn-lg btn-block" data-checkout="cakto" data-oferta="30off" href="https://pay.cakto.com.br/jqed786">Quero com 30% OFF <span aria-hidden="true">→</span></a>
+        <button class="volta-nao" type="button" data-fecha>Não, obrigado</button>
+        <p class="volta-nota">Mesmo caso completo · acesso imediato · garantia de 7 dias</p>
+    </dialog>
     <dialog id="modal">
         <button aria-label="Fechar" id="close-modal" type="button">×</button>
         <div id="modal-content"></div>
     </dialog>
-    <script src="app.js?v=4"></script>
+    <script src="app.js?v=5"></script>
 </body>
 
 </html>
