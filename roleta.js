@@ -1,5 +1,5 @@
 // Substitua somente esta URL pelo checkout definitivo dos dois casos.
-const checkoutDoisCasos = 'https://pay.kiwify.com.br/OfDohiQ';
+const checkoutDoisCasos = 'https://pay.cakto.com.br/ia83zhp';
 const oferta = document.querySelector('#roleta-oferta');
 const etapaGiro = oferta.querySelector('.etapa-giro');
 const premio = oferta.querySelector('.resultado');
@@ -37,7 +37,7 @@ function revelar(celebrar) {
   }
 }
 combo.href = checkoutDoisCasos + location.search; // repassa UTMs do anúncio
-document.querySelectorAll('[data-checkout="kiwify"]').forEach(link => {
+document.querySelectorAll('[data-checkout="cakto"]').forEach(link => {
   link.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
