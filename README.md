@@ -4,9 +4,12 @@ Preço atual: R$ 29,90. Preço regular futuro informado: R$ 59,90.
 Todos os botões de compra (`data-checkout`) levam, na mesma aba, a https://pay.cakto.com.br/ia83zhp.
 Os parâmetros da URL do anúncio (utm_source, utm_campaign, src, sck…) são repassados automaticamente ao checkout.
 
-## Roleta de oferta (roleta.js / roleta.css)
-Ao clicar em qualquer botão de compra (`data-checkout="cakto"`), abre a roleta que libera o Caso 020 "A Fita Desaparecida" por +R$ 12,99 (combo R$ 42,89), com prazo de 5 minutos. Na Cakto, o combo é o order bump "A Fita Desaparecida" dentro do checkout principal.
-O checkout do combo fica em `checkoutDoisCasos`, no topo do roleta.js. "Continuar só com Silêncio na Estação" leva ao checkout principal.
+## Esteira pós-compra (Cakto)
+- Checkout principal: https://pay.cakto.com.br/ia83zhp (Silêncio na Estação, R$ 29,90) com order bump A Fita Desaparecida (R$ 12,99).
+- Upsell: `upsell.html` → Pacote Mesa para Ninguém + O Último Hóspede (oferta pf95tb3, R$ 27,90).
+- Downsell: `downsell.html` → O Último Hóspede (oferta ixta3vd, R$ 14,90).
+- Final: `obrigado.html`.
+- Os botões de 1 clique vêm do Gerador de Upsell da Cakto; o código gerado substitui os links dentro de `#cakto-upsell` e `#cakto-downsell`.
 
 ## GitHub Pages
 Envie o conteúdo ao repositório com index.html na raiz. Preserve a pasta images.
