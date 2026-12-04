@@ -9,7 +9,7 @@ Os parâmetros da URL do anúncio (utm_source, utm_campaign, src, sck…) são r
 - Upsell: `upsell.html` → Pacote Mesa para Ninguém + O Último Hóspede (oferta pf95tb3, R$ 27,90).
 - Downsell: `downsell.html` → O Último Hóspede (oferta ixta3vd, R$ 14,90).
 - Final: `obrigado.html`.
-- Os botões de 1 clique vêm do Gerador de Upsell da Cakto; o código gerado substitui os links dentro de `#cakto-upsell` e `#cakto-downsell`.
+- Os botões de 1 clique (Gerador de Upsell da Cakto) já estão nas páginas. Upsell recusado vai para downsell.html; aceite ou recusa do downsell vai para a área de membros.
 
 ## GitHub Pages
 Envie o conteúdo ao repositório com index.html na raiz. Preserve a pasta images.

@@ -48,9 +48,10 @@
     <div class="price">R$ 27,90 <small>pelos dois</small></div>
     <p class="note">Menos do que você pagou pelo primeiro caso. Esta oferta não aparece de novo depois que você sair desta página.</p>
     <div class="cta-area" id="cakto-upsell">
-      <!-- BOTÕES DO GERADOR DE UPSELL DA CAKTO: substituir os dois links abaixo pelo código gerado no painel -->
-      <a class="btn" href="https://pay.cakto.com.br/pf95tb3">Sim, quero os dois casos por R$ 27,90</a>
-      <a class="decline" href="downsell.html">Não, obrigado. Quero ficar só com o meu caso.</a>
+      <cakto-upsell-buttons>
+        <cakto-upsell-accept bg-color="#a8452c" text-color="#ffffff" upsell-accept-url="members_area" offer-id="pf95tb3" app-base-url="https://app.cakto.com.br" offer-type="upsell" upsell-reject-url="https://erickgit1.github.io/Jogos-de-misterio/downsell.html">Sim, quero os dois casos por R$ 27,90</cakto-upsell-accept>
+        <cakto-upsell-reject upsell-reject-url="https://erickgit1.github.io/Jogos-de-misterio/downsell.html">Não, obrigado. Quero ficar só com o meu caso.</cakto-upsell-reject>
+      </cakto-upsell-buttons>
     </div>
     <div class="trust"><span>Pagamento seguro Cakto</span><span>Garantia de 7 dias</span></div>
   </section>
@@ -58,5 +59,11 @@
   <p class="quote">“Motivo não é prova. Quero saber onde cada um estava.”<span>— Delegada Rosa Marinho, nos dossiês</span></p>
 </main>
 <footer><div class="wrap">Jogos de investigação em PDF · histórias, pessoas e instituições fictícias.</div></footer>
+<style>
+  cakto-upsell-buttons{display:grid;gap:12px;justify-items:center;width:100%}
+  cakto-upsell-accept::part(button){background-color:#a8452c;color:#fff;font:700 18px/1.2 "Inter",system-ui,sans-serif;min-height:62px;padding:18px 28px;border-radius:4px;width:100%;max-width:460px}
+  cakto-upsell-reject::part(button){background:none;color:#4d5a54;font:400 14px "Inter",system-ui,sans-serif;text-decoration:underline}
+</style>
+<script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
 </body>
 </html>
