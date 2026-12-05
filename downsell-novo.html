@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex,nofollow" />
+<meta name="theme-color" content="#0a1411" />
+<title>Pagamento aprovado · Última oferta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Inter:wght@400;600;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet" />
+<link href="oferta.css?v=3" rel="stylesheet" />
+<link href="favicon.svg" rel="icon" />
+<style>
+  .files.one img:nth-child(1){left:50%;transform:translateX(-50%) rotate(-3deg)}
+  .list{margin:6px 0 0;padding:0;list-style:none}
+  .list li{position:relative;padding:9px 0 9px 26px;font-size:14.5px;color:var(--soft);border-top:1px solid var(--line)}
+  .list li::before{content:"✓";position:absolute;left:2px;top:9px;color:var(--gold);font-weight:700}
+  .list b{display:inline;font:600 14.5px var(--fb);color:var(--cream)}
+</style>
+</head>
+<body>
+<div class="ok"><i>✓</i><span><b>Pagamento aprovado.</b> Seu acesso ao Silêncio na Estação já foi enviado por e-mail.</span></div>
+
+<div class="steps" aria-label="Etapa 2 de 3"><span class="done">Compra</span><span class="now">Última oferta</span><span>Acesso</span></div>
+
+<main class="card">
+  <span class="flag">Tudo bem · só uma última pergunta</span>
+  <h1>Dois casos é demais agora? Leve <em>só o mais sombrio</em></h1>
+  <p class="sub">O Último Hóspede, no mesmo formato do Silêncio na Estação. Um clique e ele entra junto com o seu primeiro caso.</p>
+
+  <div class="files one" aria-hidden="true">
+    <img src="images/hosp-capa.jpg" alt="" width="744" height="1053" />
+  </div>
+
+  <div class="price"><strong>R$ 14,90</strong><span>só este caso</span></div>
+  <p class="per"><b>Última chance:</b> esta oferta não aparece de novo.</p>
+
+  <div id="cakto-upsell">
+    <cakto-upsell-buttons>
+      <cakto-upsell-accept bg-color="#b3482d" text-color="#ffffff" upsell-accept-url="members_area" offer-id="ixta3vd" app-base-url="https://app.cakto.com.br" offer-type="downsell" upsell-reject-url="members_area">Sim, quero O Último Hóspede</cakto-upsell-accept>
+      <cakto-upsell-reject upsell-reject-url="members_area">Não, quero ir para o meu caso</cakto-upsell-reject>
+    </cakto-upsell-buttons>
+  </div>
+
+  <p class="fine"><b>Cartão:</b> compra em 1 clique, sem digitar nada. <b>Pix:</b> um novo código aparece na hora. O caso entra na mesma área do seu primeiro caso. Garantia de 7 dias.</p>
+</main>
+
+<section class="inside" aria-label="O que vem no caso">
+  <h2>O que vem no caso</h2>
+  <div class="row"><img src="images/hosp-produto.jpg" alt="" width="1200" height="1200" loading="lazy" />
+    <div><small>Caso 018 · Homicídio</small><b>O Último Hóspede</b><p>Às 21h09, Artur Leal avisou que estava no quarto 204. Às 21h31, foi encontrado morto. O sistema dizia que o quarto estava vazio.</p></div></div>
+  <ul class="list">
+    <li><b>Dossiê completo</b> com documentos e fotos de perícia</li>
+    <li><b>Quadro de suspeitos</b> com quatro versões da mesma noite</li>
+    <li><b>Dicas graduais</b> para quando travar</li>
+    <li><b>Solução lacrada</b> para abrir só depois da acusação</li>
+  </ul>
+</section>
+
+<p class="foot">Jogos de investigação em PDF · histórias, pessoas e instituições fictícias.</p>
+
+<script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+</body>
+</html>
