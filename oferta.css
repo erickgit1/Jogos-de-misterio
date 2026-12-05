@@ -24,10 +24,10 @@ h1{margin:0 0 10px;font:400 clamp(28px,7.6vw,40px)/1.08 var(--fd);letter-spacing
 h1 em{font-style:italic;color:var(--gold)}
 .sub{margin:0 auto 14px;max-width:420px;color:var(--soft);font-size:15.5px}
 
-.files{position:relative;height:196px;margin:0 auto 14px;max-width:330px}
-.files img{position:absolute;top:8px;width:46%;aspect-ratio:744/1053;object-fit:cover;border-radius:3px;box-shadow:0 22px 30px -12px #000e,0 0 0 1px #ffffff12}
-.files img:nth-child(1){left:4%;transform:rotate(-6deg)}
-.files img:nth-child(2){right:4%;transform:rotate(5deg);top:14px}
+.files{position:relative;height:212px;margin:0 auto 12px;max-width:330px}
+.files img{position:absolute;top:6px;width:41%;aspect-ratio:744/1053;object-fit:cover;border-radius:3px;box-shadow:0 22px 30px -12px #000e,0 0 0 1px #ffffff12}
+.files img:nth-child(1){left:6%;transform:rotate(-6deg)}
+.files img:nth-child(2){right:6%;transform:rotate(5deg);top:10px}
 .files .plus{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:var(--gold);color:var(--night);font:700 28px/44px var(--fb);box-shadow:0 8px 20px #0009;z-index:2}
 
 .price{display:flex;align-items:baseline;justify-content:center;gap:10px;margin:0 0 4px}
@@ -57,5 +57,5 @@ cakto-upsell-reject::part(button){background:none;border:0;padding:12px;color:#9
 
 @media (min-width:700px){
   .card{margin-top:22px}
-  .files{height:270px}
+  .files{height:212px}
 }
