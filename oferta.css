@@ -22,9 +22,9 @@ img{display:block;max-width:100%;height:auto}
 .flag{display:inline-block;margin:6px 0 14px;padding:7px 12px;border:1px dashed #e8c46a88;border-radius:3px;font:600 11px/1 var(--fm);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
 h1{margin:0 0 10px;font:400 clamp(28px,7.6vw,40px)/1.08 var(--fd);letter-spacing:-.015em}
 h1 em{font-style:italic;color:var(--gold)}
-.sub{margin:0 auto 18px;max-width:420px;color:var(--soft);font-size:15.5px}
+.sub{margin:0 auto 14px;max-width:420px;color:var(--soft);font-size:15.5px}
 
-.files{position:relative;height:230px;margin:4px auto 18px;max-width:380px}
+.files{position:relative;height:196px;margin:0 auto 14px;max-width:330px}
 .files img{position:absolute;top:8px;width:46%;aspect-ratio:744/1053;object-fit:cover;border-radius:3px;box-shadow:0 22px 30px -12px #000e,0 0 0 1px #ffffff12}
 .files img:nth-child(1){left:4%;transform:rotate(-6deg)}
 .files img:nth-child(2){right:4%;transform:rotate(5deg);top:14px}
@@ -33,7 +33,7 @@ h1 em{font-style:italic;color:var(--gold)}
 .price{display:flex;align-items:baseline;justify-content:center;gap:10px;margin:0 0 4px}
 .price strong{font:400 52px/1 var(--fd);color:#fff}
 .price span{font-size:15px;color:var(--soft)}
-.per{margin:0 0 18px;font-size:14px;color:var(--soft)}
+.per{margin:0 0 14px;font-size:14px;color:var(--soft)}
 .per b{color:var(--gold);font-weight:600}
 
 #cakto-upsell{display:grid;justify-items:center}
